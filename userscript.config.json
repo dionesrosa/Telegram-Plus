@@ -15,12 +15,15 @@
   "updateURL": "https://raw.githubusercontent.com/dionesrosa/Telegram-Plus/main/dist/Telegram-plus.user.js",
   "downloadURL": "https://raw.githubusercontent.com/dionesrosa/Telegram-Plus/main/dist/Telegram-plus.user.js",
   "match": [
-    "*://www.telegram.com/*"
+    "*://web.telegram.org/*"
   ],
   "include": [],
   "exclude": [],
   "require": [],
-  "grant": [],
+  "grant": [
+    "unsafeWindow",
+    "GM_addStyle"
+  ],
   "connect": [],
   "tag": [],
   "run_at": "document-idle",

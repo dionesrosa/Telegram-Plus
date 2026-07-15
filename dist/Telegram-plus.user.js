@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Telegram Plus
 // @namespace    https://github.com/dionesrosa
-// @version      1.3.3
+// @version      1.3.4
 // @description  Adiciona funcionalidades para Telegram Web: download de mídia, cores por duração, zoom e melhorias visuais.
 // @author       Diones Souza
 // @license      MIT
@@ -10,7 +10,9 @@
 // @supportURL   https://github.com/dionesrosa/Telegram-Plus/issues
 // @updateURL    https://raw.githubusercontent.com/dionesrosa/Telegram-Plus/main/dist/Telegram-plus.user.js
 // @downloadURL  https://raw.githubusercontent.com/dionesrosa/Telegram-Plus/main/dist/Telegram-plus.user.js
-// @match        *://www.telegram.com/*
+// @match        *://web.telegram.org/*
+// @grant        unsafeWindow
+// @grant        GM_addStyle
 // @run-at       document-idle
 // ==/UserScript==
 
